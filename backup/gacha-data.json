@@ -50,7 +50,7 @@
         "酆公玖"
       ],
       "pending": 0,
-      "status": "active",
+      "status": "archived",
       "records": [
         {
           "id": "mw2qtl256lt31",
@@ -601,9 +601,19 @@
           "date": "2026-11-14",
           "note": "",
           "ts": 1794655566121
+        },
+        {
+          "id": "mxefrsz90857g",
+          "agent": "钟繇",
+          "cost": 37,
+          "isGold": true,
+          "date": "2026-12-08",
+          "note": "",
+          "ts": 1796718445174
         }
       ],
-      "createdAt": "2026-09-20"
+      "createdAt": "2026-09-20",
+      "pinned": true
     },
     {
       "id": "mu9wsrkk6u5c6",
