@@ -1,6 +1,30 @@
 {
   "pools": [
     {
+      "id": "mxs99uoutxcve",
+      "name": "天机骏利",
+      "type": "special",
+      "upAgents": [
+        "卢植",
+        "蒯良"
+      ],
+      "pending": 0,
+      "pinned": false,
+      "status": "active",
+      "records": [
+        {
+          "id": "mxs9a9nnr4uji",
+          "agent": "蒯良",
+          "cost": 38,
+          "isGold": true,
+          "date": "2026-12-18",
+          "note": "",
+          "ts": 1797554075748
+        }
+      ],
+      "createdAt": "2026-12-18"
+    },
+    {
       "id": "mwcr27vyjbzs1",
       "name": "陈锡载周",
       "type": "special",
@@ -2338,6 +2362,7 @@
     }
   ],
   "agentNames": [
+    "蒯良",
     "周忠",
     "陈纪",
     "酆公玖",
@@ -2396,7 +2421,6 @@
     "诸葛诞",
     "夏侯惇",
     "荀攸",
-    "虞翻",
-    "张燕"
+    "虞翻"
   ]
 }
