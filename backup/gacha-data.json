@@ -9,7 +9,7 @@
         "蒯良"
       ],
       "pending": 0,
-      "pinned": false,
+      "pinned": true,
       "status": "active",
       "records": [
         {
@@ -20,6 +20,42 @@
           "date": "2026-12-18",
           "note": "",
           "ts": 1797554075748
+        },
+        {
+          "id": "mxs9ahrjxoxqb",
+          "agent": "葛洪",
+          "cost": 36,
+          "isGold": true,
+          "date": "2026-12-18",
+          "note": "",
+          "ts": 1797554086255
+        },
+        {
+          "id": "mxs9ap041dgug",
+          "agent": "蒯良",
+          "cost": 37,
+          "isGold": true,
+          "date": "2026-12-18",
+          "note": "",
+          "ts": 1797554095636
+        },
+        {
+          "id": "mxs9awkth6935",
+          "agent": "卢植",
+          "cost": 39,
+          "isGold": true,
+          "date": "2026-12-18",
+          "note": "",
+          "ts": 1797554105453
+        },
+        {
+          "id": "my8119ugndvgv",
+          "agent": "蒯良",
+          "cost": 36,
+          "isGold": true,
+          "date": "2026-12-29",
+          "note": "",
+          "ts": 1798507677977
         }
       ],
       "createdAt": "2026-12-18"
@@ -2362,6 +2398,7 @@
     }
   ],
   "agentNames": [
+    "卢植",
     "蒯良",
     "周忠",
     "陈纪",
@@ -2420,7 +2457,6 @@
     "诸葛瑾",
     "诸葛诞",
     "夏侯惇",
-    "荀攸",
-    "虞翻"
+    "荀攸"
   ]
 }
