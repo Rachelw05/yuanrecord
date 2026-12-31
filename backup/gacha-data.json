@@ -9,7 +9,7 @@
         "蒯良"
       ],
       "pending": 0,
-      "pinned": true,
+      "pinned": false,
       "status": "active",
       "records": [
         {
@@ -56,6 +56,15 @@
           "date": "2026-12-29",
           "note": "",
           "ts": 1798507677977
+        },
+        {
+          "id": "myb9byjwrldef",
+          "agent": "蒯良",
+          "cost": 29,
+          "isGold": true,
+          "date": "2026-12-31",
+          "note": "",
+          "ts": 1798703012014
         }
       ],
       "createdAt": "2026-12-18"
